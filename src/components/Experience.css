@@ -1,0 +1,32 @@
+.exp-section { background: var(--surface); }
+
+.extra-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.4rem;
+}
+.extra-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  padding: 1.6rem;
+  border-radius: 4px;
+}
+.ec-title { font-family: var(--font-display); font-size: 0.93rem; font-weight: 700; margin-bottom: 0.3rem; }
+.ec-sub { font-size: 0.77rem; color: var(--teal); margin-bottom: 1rem; }
+.ec-list { list-style: none; }
+.ec-list li {
+  font-size: 0.79rem;
+  color: rgba(244,241,234,0.52);
+  padding: 0.2rem 0 0.2rem 1rem;
+  position: relative;
+}
+.ec-list li::before {
+  content: '→';
+  position: absolute; left: 0;
+  color: var(--muted);
+  font-size: 0.68rem;
+}
+
+@media (max-width: 900px) {
+  .extra-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+}
